@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#1a1207;color:#eaf6f8;line-height:1.55}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}header{background:linear-gradient(160deg,#3f2d0c,#1a1207 70%);padding:34px 0 18px;border-bottom:3px solid #d97706}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.kicker{letter-spacing:.18em;text-transform:uppercase;color:#fcd34d;font-size:.78rem;margin:0}
+h1{font-size:clamp(2rem,6vw,3.4rem);margin:.1em 0}.sub{color:#fde8c8;max-width:680px}
+.lang,.primary,button{background:#92400e;color:#fff;border:1px solid #f59e0b55;border-radius:10px;padding:10px 16px;cursor:pointer;font:inherit}
+.lang{white-space:nowrap}.primary{background:#b45309;margin-top:12px}button:hover{filter:brightness(1.15)}
+#tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}#tabs button{background:#ffffff14}#tabs button.active{background:#d97706;color:#1a1207;font-weight:700}
+main{padding:26px 18px 40px}.hidden{display:none!important}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:16px 0}
+.grid.small{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card,.panel{background:#2b1d0a;border:1px solid #ffffff1f;border-radius:16px;padding:18px}.card .big{font-size:1.9rem;font-weight:800;color:#fcd34d}
+.card h3{margin:.2em 0}.tag{display:inline-block;background:#d9770633;color:#fde68a;border-radius:999px;padding:2px 10px;font-size:.8rem}
+.sci{font-style:italic;color:#fcd34d}.note{color:#fde8c8}.result{font-weight:700;color:#fde68a;min-height:1.4em}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}input,select,textarea{background:#241806;color:#fff;border:1px solid #ffffff33;border-radius:10px;padding:10px;font:inherit;width:100%}
+.row input{flex:2}.row select{flex:1}label{display:block;margin:10px 0}label span{display:block;font-size:.9rem;color:#fde8c8;margin-bottom:4px}
+.clue{display:flex;gap:10px;align-items:flex-start;cursor:pointer}.clue input{width:auto;margin-top:5px}
+.quizQ{background:#2b1d0a;border-radius:14px;padding:16px;margin:12px 0}.quizQ label{display:flex;gap:8px}.quizQ input{width:auto}
+.danger{background:#991b1b}.logItem{display:flex;justify-content:space-between;gap:10px;background:#2b1d0a;border-radius:12px;padding:12px 16px;margin:8px 0}
+footer{padding:24px 18px 40px;color:#d6b98a;font-size:.9rem}textarea{margin:10px 0}
+@media(max-width:500px){.top{flex-direction:column}.row{flex-direction:column}}
